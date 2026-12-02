@@ -10,3 +10,9 @@ Each example should show:
 4. What a useful warning would say, or why there should be no warning.
 
 Keep examples self-contained and use made-up names and data. Avoid copying code or documentation from another project unless its license permits that reuse.
+
+## Current design example
+
+[Removed CLI option still in a guide](removed-option-proposed-output.md) shows
+the proposed evidence for DocHeal's first check. It is a manually illustrated
+design example, not output from a working command.
